@@ -1,2 +1,33 @@
 # claude-subscription-training
 # claude-subscription-training
+
+Agenda
+------
+
+**Artifacts**
+
+**1. Artiface demo as per the prompt sheet - interactive sprint capacity calculator**
+
+    Prompt 1: Build an interactive sprint capacity calculator. Inputs: team size, sprint length in working days, holidays (total person-days), % of time on meetings and support, focus factor (default 0.7). Output: available developer-hours and estimated story points at 1 point per 6 focused hours, with a breakdown table.
+
+    Prompt 2: Add a field for on-call hours per person.
+
+    Prompt 3: Show the result in amber if capacity is below 70% of a full sprint.
+
+2. Ask the participants to thinkabout an artifact and ask them to paste their prompts in the chat. 
+3. Ask them to build(any volunteers to share their screen and show what they built)
+
+**2. Create a prompt optimiser Artifact**
+
+   Prompt 1: Create a prompt optimiser artifact. whenever i want to type a prompt instead of directly giving it to the agent i want to optimise and build a prompt template kind of thing.
+
+**Connectors**
+**1. Build my TODAY Workspace**
+
+  Prompt 1: Build my "Today" workspace. Using my connected Gmail, Google Calendar, Slack, and GitHub, pull together everything I need to plan and run today, and present it as a single dashboard-style page.
+
+  Prompt 2: add a refresh button to get the updated status and tasks.
+
+  
+
+  
