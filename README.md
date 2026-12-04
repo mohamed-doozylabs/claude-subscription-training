@@ -2,6 +2,18 @@
 Agenda
 ------
 
+**Projects - Create a Project in claude and do the below steps**
+    
+**Instructions**
+    - Instructions are the primary commands that you provide claude like 
+        - Your name
+        - Voice and tone
+        - Never book a meeting without confirming the date with me
+
+**Context**
+    Whatever instruction, files you are giving to context wil be applicable and remembered/referenced across all the chats under the project
+ 
+
 # Artifacts
 
 **1. Artiface demo as per the prompt sheet - interactive sprint capacity calculator**
