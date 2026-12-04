@@ -1,6 +1,4 @@
 # claude-subscription-training
-# claude-subscription-training
-
 Agenda
 ------
 
@@ -18,8 +16,8 @@ Agenda
 3. Ask them to build(any volunteers to share their screen and show what they built)
 
 **2. Create a prompt optimiser Artifact**
-
-   Prompt 1: Create a prompt optimiser artifact. whenever i want to type a prompt instead of directly giving it to the agent i want to optimise and build a prompt template kind of thing.
+    
+    Prompt 1: Create a prompt optimiser artifact. whenever i want to type a prompt instead of directly giving it to the agent i want to optimise and build a prompt template kind of thing.
 
 **Connectors**
 **1. Build my TODAY Workspace**
