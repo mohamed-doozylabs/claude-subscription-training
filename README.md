@@ -22,10 +22,14 @@ Agenda
 # Connectors
 **1. Build my TODAY Workspace**
 
-      Prompt 1: Build my "Today" workspace. Using my connected Gmail, Google Calendar, Slack, and GitHub, pull together everything I need to plan and run today, and present it as a single dashboard-style page.
+    Prompt 1: Build my "Today" workspace. Using my connected Gmail, Google Calendar, Slack, and GitHub, pull together everything I need to plan and run today, and present it as a single dashboard-style page.
 
-      Prompt 2: add a refresh button to get the updated status and tasks.
+    Prompt 2: add a refresh button to get the updated status and tasks.
 
-  
+**2. Connect github repo** - **Only for PRO plan**
+
+    Prompt 1: Explain this repo's architecture in under 10 lines, then draw it as a Mermaid diagram.
+    Prompt 2: Find API routes that are missing input validation. List the file, the function and what's unchecked.
+    Prompt 3: Write a pull-request description for adding validation to POST /todos: summary, changes and test plan.
 
   
