@@ -50,4 +50,9 @@ Agenda
     Prompt 2: Find API routes that are missing input validation. List the file, the function and what's unchecked.
     Prompt 3: Write a pull-request description for adding validation to POST /todos: summary, changes and test plan.
 
+# Cowork
+
+    Prompt 1: Process the meeting notes and email the actions, agendas, blockers to kader.powersoft@gmail.com with subject and meeting content and then open whatsapp web in chrome and send the same agenda to +919384677007.
+    
+
   
