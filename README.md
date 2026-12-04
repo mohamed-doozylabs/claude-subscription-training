@@ -17,7 +17,7 @@ Agenda
  
 
 # Artifacts
-
+    
 **1. Artiface demo as per the prompt sheet - interactive sprint capacity calculator**
 
     Prompt 1: Build an interactive sprint capacity calculator. Inputs: team size, sprint length in working days, holidays (total person-days), % of time on meetings and support, focus factor (default 0.7). Output: available developer-hours and estimated story points at 1 point per 6 focused hours, with a breakdown table.
@@ -32,6 +32,10 @@ Agenda
 **2. Create a prompt optimiser Artifact**
     
     Prompt 1: Create a prompt optimiser artifact. whenever i want to type a prompt instead of directly giving it to the agent i want to optimise and build a prompt template kind of thing.
+
+**3. Meeting Notes Analyser**
+
+    Prompt 1: create an artifact to process meeting notes. The user will paste the meeting notes and then it should be listed out the action items, blockers, owners etc. You can use claude LLM to process the notes.
 
 # Connectors
 **1. Build my TODAY Workspace**
