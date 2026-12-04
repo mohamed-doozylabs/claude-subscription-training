@@ -53,6 +53,44 @@ Agenda
 # Cowork
 
     Prompt 1: Process the meeting notes and email the actions, agendas, blockers to kader.powersoft@gmail.com with subject and meeting content and then open whatsapp web in chrome and send the same agenda to +919384677007.
+
+    Day-to-day work tasks you can do on the Claude Pro plan:
+
+        Meeting notes summarization
+        Email drafting and replies
+        Inbox triage and follow-up tracking
+        WhatsApp and Slack message sending
+        Calendar scheduling and reminders
+        Daily morning brief
+        Report and proposal writing
+        Presentation and slide deck creation
+        Spreadsheet building and data analysis
+        Dashboard and chart creation
+        Web research and competitor analysis
+        Document review and summarization
+        PDF extraction and form filling
+        Invoice and quotation preparation
+        Travel itinerary and package planning
+        Flight and hotel search
+        Social media post and caption writing
+        Instagram content calendar planning
+        Blog and website content writing
+        Customer enquiry response templates
+        Code writing, debugging and review
+        Training material and quiz creation
+        Course content and lesson plans
+        Resume and job description writing
+        Contract and policy drafting
+        Translation (English ↔ Tamil and others)
+        Google Drive file search and organization
+        Website form filling and data entry
+        Task lists and project tracking
+        Scheduled recurring tasks (daily or weekly reports)
+        Web pages, landing pages and posters
+        Brainstorming and whiteboard diagrams
+        Personal branding content
+        Feedback analysis from surveys and batches
+        Desktop app automation (computer use)
     
 
   
