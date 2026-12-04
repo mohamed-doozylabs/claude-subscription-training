@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Workshop Prompt Sheet — Claude for Software Teams</title>
+<style>
+  @page { size: A4; margin: 18mm 20mm 18mm 20mm; }
+  :root { --ink:#1f1f1d; --muted:#6b6a66; --code-bg:#f5f4f0; --chip:#efeee9; --rule:#e4e2dc; --teal:#0f766e; --coral:#c2410c; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.5; margin: 0; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 26pt; line-height: 1.15; margin: 0 0 8pt; }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 17pt; margin: 20pt 0 6pt; page-break-after: avoid; }
+  h3 { font-size: 10.5pt; margin: 12pt 0 4pt; page-break-after: avoid; }
+  p { margin: 4pt 0 6pt; }
+  ul, ol { margin: 4pt 0 8pt; padding-left: 18pt; }
+  li { margin: 2pt 0; }
+  .byline span { display:inline-block; background: var(--chip); color: var(--muted); border-radius: 4px; padding: 1pt 6pt; font-size: 9.5pt; }
+  pre { background: var(--code-bg); border-radius: 6px; padding: 8pt 10pt; font-family: Menlo, "SF Mono", Consolas, monospace; font-size: 9pt; line-height: 1.5; white-space: pre-wrap; margin: 4pt 0 8pt; page-break-inside: avoid; }
+  code { font-family: Menlo, "SF Mono", Consolas, monospace; font-size: 9pt; background: var(--code-bg); padding: 0 3pt; border-radius: 3px; }
+  .tag { display:inline-block; font-size: 8pt; font-weight: 700; letter-spacing: .04em; padding: 1pt 6pt; border-radius: 3px; color:#fff; vertical-align: 1pt; }
+  .do { background: var(--teal); } .watch { background: var(--coral); }
+  table { border-collapse: collapse; width: 100%; margin: 6pt 0 8pt; font-size: 9.5pt; page-break-inside: avoid; }
+  th, td { border-bottom: 1px solid var(--rule); text-align: left; padding: 4pt 6pt; vertical-align: top; }
+  th { font-weight: 600; }
+  .check { list-style: none; padding-left: 0; }
+  .check li::before { content: "☐"; margin-right: 6pt; }
+  .note { color: var(--muted); font-size: 9.5pt; }
+  .keep { page-break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<h1>Workshop Prompt Sheet — Claude for Software Teams</h1>
+<p class="byline"><span>Dec 2026</span> · <span>@Tattvam</span></p>
+
+<h2>How to use this sheet</h2>
+<p>Copy each prompt into Claude exactly as written. Prompts marked <span class="tag do">DO</span> run on your free account at claude.ai. Prompts marked <span class="tag watch">WATCH</span> need a paid plan, so the trainer demos them.</p>
+<ul>
+  <li><b>Paste, don't type.</b> The prompts are written to get a good result in one or two turns, which saves your free usage.</li>
+  <li><b>Fix a weak prompt by editing it</b>, not by adding correction messages.</li>
+  <li><b>Hit the usage limit?</b> Pair up with a neighbour and keep going.</li>
+  <li><b>Use personal accounts</b> (GitHub) and the workshop sample repo only. Never paste company code, secrets, API keys or customer data.</li>
+  <li>Text in [square brackets] is yours to fill in.</li>
+</ul>
+
+<h3>Before the session (10 min)</h3>
+<ol>
+  <li>Sign in at claude.ai with a personal free account.</li>
+  <li>Settings: check that <b>memory</b> is turned on.</li>
+  <li>Customize → Connectors → <b>GitHub Integration → Connect</b>, using a personal GitHub account.</li>
+  <li>Open the sample repo once: <b>[sample repo link from the trainer]</b></li>
+</ol>
+
+<h3>What your free account covers</h3>
+<table>
+  <tr><th>Feature</th><th>Free</th><th>Paid</th><th>Today</th></tr>
+  <tr><td>Memory, Styles, Artifacts</td><td>Yes</td><td>Yes</td><td><span class="tag do">DO</span> Modules 1–2</td></tr>
+  <tr><td>Projects</td><td>Up to 5</td><td>Unlimited</td><td><span class="tag do">DO</span> Module 1</td></tr>
+  <tr><td>GitHub connector</td><td>Yes</td><td>Yes</td><td><span class="tag do">DO</span> Module 3</td></tr>
+  <tr><td>Gmail, Calendar, Drive</td><td>Not included</td><td>Yes</td><td><span class="tag watch">WATCH</span> Module 3</td></tr>
+  <tr><td>Claude Code, Cowork</td><td>Not included</td><td>Paid plans — check pricing</td><td><span class="tag watch">WATCH</span> Module 4</td></tr>
+  <tr><td>Models</td><td>Sonnet, Haiku</td><td>+ Opus</td><td></td></tr>
+</table>
+
+<h2>Module 1 — Memory, Styles &amp; Projects</h2>
+<p>Goal: a chat that starts already briefed on you, your answer format and your codebase.</p>
+<p><span class="tag do">DO</span> <b>A · Memory</b> — paste in a new chat. Then open another new chat and ask: <i>"How do I like code changes shown?"</i></p>
+<pre>Remember this about me: I'm a backend developer working in TypeScript (Node 20, Express) with PostgreSQL. Our team uses pnpm and Conventional Commits. When you suggest code changes, show them as a unified diff.</pre>
+<p><span class="tag do">DO</span> <b>B · Style description</b> — tools menu in the chat box → Use style → Create &amp; edit styles → Create custom style → Describe style instead → paste:</p>
+<pre>Write like a senior code reviewer. List findings ranked by severity (High, Medium, Low). For each: file and line, the problem in one sentence, and a suggested fix as a diff. No praise, no preamble.</pre>
+<p class="note">If the Styles menu looks different on your account, paste this text at the top of the project instructions in C instead.</p>
+<p><span class="tag do">DO</span> <b>C · Project instructions</b> — create a project called <i>Workshop Repo</i>, paste this as its instructions, then add the sample repo via + → GitHub (or upload its README):</p>
+<pre>This project is the workshop sample repo: a small TODO REST API in TypeScript and Express. Follow the existing folder structure. Every new endpoint needs input validation and a test. Prefer small, reviewable changes.</pre>
+<div class="keep">
+<p><span class="tag do">DO</span> <b>D · Test it</b> — inside the project, with your style on:</p>
+<pre>Review this function for problems:
+
+async function refund(id, amt) {
+  const p = await db.payments.find(id)
+  p.amount -= amt
+  await db.payments.save(p)
+  return p
+}</pre>
+</div>
+<p><span class="tag do">DO</span> <b>E · Curate (optional)</b> — tell Claude one wrong fact about yourself, then correct it ("That's wrong — I now use …") or edit it in Settings.</p>
+
+<h2>Module 2 — Artifacts</h2>
+<p>Goal: ask for a working tool, then improve it with small, specific changes — never "start again". In pairs, one person builds A and the other builds B.</p>
+<p><span class="tag do">DO</span> <b>A · Sprint capacity calculator</b> — build it, change the inputs to check the numbers, then send the two iterations one at a time.</p>
+<pre>Build an interactive sprint capacity calculator. Inputs: team size, sprint length in working days, holidays (total person-days), % of time on meetings and support, focus factor (default 0.7). Output: available developer-hours and estimated story points at 1 point per 6 focused hours, with a breakdown table.</pre>
+<pre>Add a field for on-call hours per person.</pre>
+<pre>Show the result in amber if capacity is below 70% of a full sprint.</pre>
+<p><span class="tag do">DO</span> <b>B · Secret and certificate expiry tracker</b> — build it, add a row and tick one item as renewed, then iterate. Sample data only.</p>
+<pre>Build a tracker for certificate and secret rotation. Columns: name, type (TLS cert / API key / DB password), environment (dev / staging / prod), owner, expires on, renewed (checkbox). Pre-fill 8 realistic sample rows. Let me add and delete rows and sort by expiry date.</pre>
+<pre>Flag expired items in red and items due within 14 days in amber.</pre>
+<pre>Add a filter by environment and an Export CSV button.</pre>
+<p>Data typed into an artifact preview may not be saved — use Export CSV to keep it.</p>
+<p><b>Fixing something that broke:</b> name the one change and protect the rest.</p>
+<pre>The total ignores holidays — fix that and change nothing else.</pre>
+
+<h2>Module 3 — Connectors</h2>
+<p>Goal: let Claude read your repo directly, and confirm before it acts. On the free plan you use GitHub. The trainer demos Gmail, Calendar and Drive.</p>
+<h3>Setup</h3>
+<ol>
+  <li>Connect GitHub (if you didn't before the session): Customize → Connectors → GitHub Integration → Connect, using your personal GitHub account.</li>
+  <li>Start a new chat → + → Add from GitHub → pick the sample repo's <code>src</code> folder.</li>
+  <li>Run prompts 1–3 in that same chat, one at a time — prompt 3 builds on prompt 2.</li>
+</ol>
+<p><span class="tag do">DO</span> <b>1 · Understand the repo</b></p>
+<pre>Explain this repo's architecture in under 10 lines, then draw it as a Mermaid diagram.</pre>
+<p><span class="tag do">DO</span> <b>2 · Find gaps</b></p>
+<pre>Find API routes that are missing input validation. List the file, the function and what's unchecked.</pre>
+<p><span class="tag do">DO</span> <b>3 · Write the PR description</b></p>
+<pre>Write a pull-request description for adding validation to POST /todos: summary, changes and test plan.</pre>
+<div class="keep">
+<p><span class="tag watch">WATCH</span> <b>4 · Chain across sources (trainer demo)</b> — Gmail and Calendar connectors aren't included in the free plan. Watch the trainer run it, and notice Claude asking before it sends. The trainer declines.</p>
+<pre>Find a free 30-minute slot in my calendar tomorrow and draft — don't send — an email asking my lead to review this PR.</pre>
+</div>
+<p><b>When Claude can't find something:</b> name the source and the place ("Look in src/routes/todos.ts"), check the connector is on for this chat, and click Sync now on repo files.</p>
+
+<h2>Module 4 — Write a delegation brief</h2>
+<p>Goal: turn a task into a brief you could hand to Claude Code or Cowork — or to a teammate.</p>
+<p><span class="tag watch">WATCH</span> The trainer demos Claude Code and Cowork, which need a paid plan. <span class="tag do">DO</span> Then you write the brief on your free account:</p>
+<ol>
+  <li>Pick a task: add pagination to GET /todos, upgrade one dependency, or write release notes.</li>
+  <li>Paste the prompt below with your task filled in.</li>
+  <li>Improve the brief until it has acceptance criteria and clear checkpoints, then save it.</li>
+</ol>
+<pre>I want to delegate this task to an AI coding agent: [your task]. Is it well defined, checkable and low-risk? Where should a human checkpoint go? Rewrite it as a clear brief with context, acceptance criteria, files likely involved, and when to stop and ask me.</pre>
+<p><b>A good brief has:</b> a clear goal, acceptance criteria you can check (tests pass, checklist met), the files or folders involved, and a stop point ("plan first and wait for my approval", "don't run migrations").</p>
+<p><b>When you review the result:</b> read the whole diff, re-run the tests yourself, check nothing outside the task changed, and check no secrets or debug code were left behind.</p>
+
+<div class="keep">
+<h2>After the workshop: your first week</h2>
+<p>About one hour in total, spread across the week. All of it works on a free account.</p>
+<ul class="check">
+  <li><b>Mon (10 min)</b> — set up memory and a Code Reviewer style</li>
+  <li><b>Tue (15 min)</b> — create a project for your main repo: instructions plus GitHub files</li>
+  <li><b>Wed (15 min)</b> — build one tool your team keeps needing</li>
+  <li><b>Thu (10 min)</b> — ask one real question about your repo through the GitHub connector</li>
+  <li><b>Fri (10 min)</b> — write one delegation brief, ready for Claude Code</li>
+</ul>
+</div>
+
+<div class="keep">
+<h3>Habits that keep you safe</h3>
+<ul>
+  <li>No API keys, passwords or customer data in prompts — follow your company's AI policy.</li>
+  <li>Claude drafts; you press send. Read every confirmation before approving an action.</li>
+  <li>Verify code: run it, test it, read the diff.</li>
+  <li>Keep project instructions and memory current — stale briefings give confident, wrong answers.</li>
+</ul>
+<p>Plans and features change; check <b>claude.com/pricing</b> for what each plan includes.</p>
+</div>
+
+</body>
+</html>

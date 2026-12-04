@@ -1,0 +1,9 @@
+number,title,labels,closed_at,customer_facing
+136,DELETE with non-numeric id returns 500,bug,2026-11-18,yes
+138,Add due dates to todos,feature,2026-11-20,yes
+139,PATCH can overwrite id and createdAt,bug;security,2026-11-21,yes
+140,Validate title on POST /todos,feature;breaking-change,2026-11-25,yes
+141,Refactor todo store into class,chore,2026-11-26,no
+142,Paginate GET /todos,feature,2026-11-28,yes
+145,Bump express to 4.21,dependencies,2026-12-01,no
+147,Version in health endpoint,feature,2026-12-02,no
