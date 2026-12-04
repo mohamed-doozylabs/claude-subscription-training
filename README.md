@@ -22,9 +22,9 @@ Agenda
 **Connectors**
 **1. Build my TODAY Workspace**
 
-  Prompt 1: Build my "Today" workspace. Using my connected Gmail, Google Calendar, Slack, and GitHub, pull together everything I need to plan and run today, and present it as a single dashboard-style page.
+      Prompt 1: Build my "Today" workspace. Using my connected Gmail, Google Calendar, Slack, and GitHub, pull together everything I need to plan and run today, and present it as a single dashboard-style page.
 
-  Prompt 2: add a refresh button to get the updated status and tasks.
+      Prompt 2: add a refresh button to get the updated status and tasks.
 
   
 
