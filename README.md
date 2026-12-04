@@ -2,7 +2,7 @@
 Agenda
 ------
 
-**Artifacts**
+# Artifacts
 
 **1. Artiface demo as per the prompt sheet - interactive sprint capacity calculator**
 
@@ -19,7 +19,7 @@ Agenda
     
     Prompt 1: Create a prompt optimiser artifact. whenever i want to type a prompt instead of directly giving it to the agent i want to optimise and build a prompt template kind of thing.
 
-**Connectors**
+# Connectors
 **1. Build my TODAY Workspace**
 
       Prompt 1: Build my "Today" workspace. Using my connected Gmail, Google Calendar, Slack, and GitHub, pull together everything I need to plan and run today, and present it as a single dashboard-style page.
